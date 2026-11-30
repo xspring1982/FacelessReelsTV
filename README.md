@@ -5,7 +5,7 @@
 A faceless YouTube niche is a channel format where no person appears on camera: a voiceover, captions and visuals carry every video.
 
 <!-- BEGIN UPDATED -->
-Last updated: 2026-11-23. Radar snapshot: 2026-11-22.
+Last updated: 2026-11-30. Radar snapshot: 2026-11-29.
 <!-- END UPDATED -->
 
 **In 30 seconds:**
@@ -49,6 +49,8 @@ These are the faceless niches FacelessReels.tv makes videos in today, grouped by
 | [Stick figure explainers](https://facelessreels.tv/niches/sketch-animation) | Explainers & curiosity | Stick figure | 9:16 Shorts | Thin hand-drawn stick figures act out the answer to one curious question on a sheet of paper. |
 | [Cartoon what-ifs](https://facelessreels.tv/niches/what-if-videos) | Explainers & curiosity | 2D cartoon | 9:16 Shorts | One hypothetical per video, told with flat-vector cartoon characters over painted places. |
 | [Stick figure sitcom](https://facelessreels.tv/niches/stickman) | Comedy & everyday life | Stick figure | 9:16 Shorts | Narrated stick-figure films that answer one curious everyday question each. |
+| [Mythology stories](https://facelessreels.tv/niches/myth-stories) | Mythology & folklore | Image slideshow | 9:16 Shorts | One myth per video, from Greek to Norse, retold over monumental painted scenes. |
+| [Bible stories animation](https://facelessreels.tv/niches/bible-stories) | Faith & religion | Image slideshow | 9:16 Shorts | One Bible passage per video, retold respectfully over oil-painted scenes with a calm narrator. |
 <!-- END NICHES -->
 
 The full directory, with samples for every niche and how the categories fit together, is on the faceless niches page linked above.
@@ -60,14 +62,14 @@ The faceless niches breaking out right now are the ones where brand-new channels
 <!-- BEGIN CHANNELS -->
 | Channel | Style | Format | Channel age | Subscribers | Top video views |
 |---|---|---|---|---|---|
-| Jeremy Bearimy | 3D animation | Long-form | 43 days | 64.7K | 892K |
-| DOOMPERK | 3D animation | Long-form | 34 days | 22.7K | 421.1K |
-| ConChaser | Stick figure | Long-form | 37 days | 32.9K | 388.8K |
-| CA Daily English | 3D animation | Long-form | 45 days | 16.3K | 350K |
-| Archive in Minutes | 2D cartoon | Long-form | 53 days | 25.6K | 251.1K |
-| Ziro History | Map animation | Long-form | 50 days | 29.7K | 234.1K |
-| Okeanos History | Map animation | Long-form | 32 days | 7.1K | 207.8K |
-| Day One Films | Stick figure | Long-form | 55 days | 106K | 180.2K |
+| Jeremy Bearimy | 3D animation | Long-form | 50 days | 68.3K | 940.2K |
+| ConChaser | Stick figure | Long-form | 44 days | 36.2K | 695.5K |
+| DOOMPERK | 3D animation | Long-form | 41 days | 26.4K | 512K |
+| CA Daily English | 3D animation | Long-form | 53 days | 27.1K | 361.8K |
+| Okeanos History | Map animation | Long-form | 40 days | 8.3K | 241.1K |
+| Ziro History | Map animation | Long-form | 57 days | 31.1K | 236.6K |
+| Archive in Minutes | 2D cartoon | Long-form | 60 days | 27.7K | 207.3K |
+| Day One Films | Stick figure | Long-form | 63 days | 113K | 115.9K |
 <!-- END CHANNELS -->
 
 Subscribers and views are YouTube's public counts at the time of the snapshot; they are not estimates. Radar only tracks channels with no on-camera host, so music, gaming streams and creators on camera are left out. The full weekly board, with Shorts and long-form ranked separately, is on [Faceless Radar's YouTube trends](https://facelessreels.tv/radar/youtube).
@@ -103,11 +105,11 @@ Views per subscriber is a video's views divided by its channel's subscribers: a 
 <!-- BEGIN RATIO -->
 | Video | Channel | Style | Views | Views per subscriber |
 |---|---|---|---|---|
-| The Last 77 Seconds of the Florida Learjet 60 Before The Crash | TALEYE | 3D animation | 4.5M | 1144× |
-| The Only Animals That Make Orcas Run Away | ApexMorph | 2D cartoon | 4M | 512× |
-| Why Orcas Are Terrified Of Humpback whales | ApexMorph | 2D cartoon | 3.1M | 400× |
-| How a Jungle Hole Becomes the Cu Chi Tunnels | You Made It | 3D animation | 37.7M | 284× |
-| Why You'd Never Want To Meet A Sperm Whale | Depth Theory | Stick figure | 9.4M | 271× |
+| The Last 77 Seconds of the Florida Learjet 60 Before The Crash | TALEYE | 3D animation | 4.5M | 1074× |
+| The Florida Learjet Crash Reconstructed in 3D: The Last 60 Seconds (New Details) | Fault Lines Official | 3D animation | 1.9M | 175× |
+| Why Perfect Railroads Don't Work | Ricks Clips | Stick figure | 32.3M | 158× |
+| Same fight. Same kid. 😡 vs 🤝 Kids forget what you fought about, never how 💛 | mevsmywife | Stick figure | 8.8M | 109× |
+| Daddy’s LOUD Guitar Woke Up the Whole House… BIG TROUBLE! 😱🎸 \| Slow English (A2) | Milo Fruit Stories | 3D animation | 1.3M | 98.4× |
 <!-- END RATIO -->
 
 A high ratio on a small channel is the clearest sign that a format, not an existing audience, is doing the work. That is the kind of format worth studying before you choose a niche.

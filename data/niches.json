@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-23",
+  "generated": "2026-11-30",
   "source": "https://facelessreels.tv",
   "license": "CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)",
   "niches": [
@@ -14,7 +14,7 @@
       "example_channel": null,
       "example_subscribers": null,
       "example_top_video_views": null,
-      "examples_as_of": "2026-11-22"
+      "examples_as_of": "2026-11-29"
     },
     {
       "niche": "Mystery cartoons",
@@ -26,8 +26,8 @@
       "page_url": "https://facelessreels.tv/niches/mystery-cartoon-stories",
       "example_channel": "Milo Fruit Stories",
       "example_subscribers": 12800,
-      "example_top_video_views": 1200000,
-      "examples_as_of": "2026-11-22"
+      "example_top_video_views": 1300000,
+      "examples_as_of": "2026-11-29"
     },
     {
       "niche": "Scary stories",
@@ -40,7 +40,7 @@
       "example_channel": "Depth Theory",
       "example_subscribers": 34600,
       "example_top_video_views": 9400000,
-      "examples_as_of": "2026-11-22"
+      "examples_as_of": "2026-11-29"
     },
     {
       "niche": "Painted history",
@@ -53,7 +53,7 @@
       "example_channel": "Ricks Clips",
       "example_subscribers": 204000,
       "example_top_video_views": 34500000,
-      "examples_as_of": "2026-11-22"
+      "examples_as_of": "2026-11-29"
     },
     {
       "niche": "Battle maps",
@@ -66,7 +66,7 @@
       "example_channel": null,
       "example_subscribers": null,
       "example_top_video_views": null,
-      "examples_as_of": "2026-11-22"
+      "examples_as_of": "2026-11-29"
     },
     {
       "niche": "Stick figure explainers",
@@ -79,7 +79,7 @@
       "example_channel": null,
       "example_subscribers": null,
       "example_top_video_views": null,
-      "examples_as_of": "2026-11-22"
+      "examples_as_of": "2026-11-29"
     },
     {
       "niche": "Cartoon what-ifs",
@@ -90,9 +90,9 @@
       "description": "One hypothetical per video, told with flat-vector cartoon characters over painted places.",
       "page_url": "https://facelessreels.tv/niches/what-if-videos",
       "example_channel": "Jeremy Bearimy",
-      "example_subscribers": 64700,
-      "example_top_video_views": 2000000,
-      "examples_as_of": "2026-11-22"
+      "example_subscribers": 68300,
+      "example_top_video_views": 2100000,
+      "examples_as_of": "2026-11-29"
     },
     {
       "niche": "Stick figure sitcom",
@@ -103,9 +103,35 @@
       "description": "Narrated stick-figure films that answer one curious everyday question each.",
       "page_url": "https://facelessreels.tv/niches/stickman",
       "example_channel": "BrainZap",
-      "example_subscribers": 3800,
-      "example_top_video_views": 847900,
-      "examples_as_of": "2026-11-22"
+      "example_subscribers": 4100,
+      "example_top_video_views": 889700,
+      "examples_as_of": "2026-11-29"
+    },
+    {
+      "niche": "Mythology stories",
+      "category": "Mythology & folklore",
+      "category_url": null,
+      "style": "Image slideshow",
+      "format": "9:16 Shorts",
+      "description": "One myth per video, from Greek to Norse, retold over monumental painted scenes.",
+      "page_url": "https://facelessreels.tv/niches/myth-stories",
+      "example_channel": null,
+      "example_subscribers": null,
+      "example_top_video_views": null,
+      "examples_as_of": "2026-11-29"
+    },
+    {
+      "niche": "Bible stories animation",
+      "category": "Faith & religion",
+      "category_url": null,
+      "style": "Image slideshow",
+      "format": "9:16 Shorts",
+      "description": "One Bible passage per video, retold respectfully over oil-painted scenes with a calm narrator.",
+      "page_url": "https://facelessreels.tv/niches/bible-stories",
+      "example_channel": null,
+      "example_subscribers": null,
+      "example_top_video_views": null,
+      "examples_as_of": "2026-11-29"
     }
   ]
 }
