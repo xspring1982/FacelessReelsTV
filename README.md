@@ -159,4 +159,4 @@ For a longer list of formats with examples, read [faceless YouTube channel ideas
 
 ---
 
-**License:** text and data [CC BY 4.0](LICENSE) (credit "FacelessReels.tv" with a link), script [MIT](LICENSE-CODE). Channel names and counts belong to their owners and YouTube. Spotted an error? [Open an issue](https://github.com/xspring1982/FacelessReelsTV/issues).
+**License:** text and data [CC BY 4.0](LICENSE) (credit "FacelessReels.tv" with a link), script [MIT](LICENSE-CODE). Channel names and counts belong to their owners and YouTube. Spotted an error? [Open an issue](https://github.com/xspring1982/facelessreels-oss/issues).
